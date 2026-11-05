@@ -1,6 +1,6 @@
 {
   "id": "k8s-aiops",
-  "name": "k8s AIops",
+  "name": "Kubernetes Operations",
   "description": "Governed Kubernetes ops — 55 MCP tools with audit, budget, undo, risk-tier audit labels.",
   "skills": [
     "./skills"
