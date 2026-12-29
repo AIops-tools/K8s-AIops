@@ -130,3 +130,17 @@ and all five root gates passed. Fresh outside-checkout wheel installation with
 site-packages imports and the resolved MCP SDK passed the outcome suite;
 additional declared-return-schema regressions passed in source and installed
 environments. This is local protocol evidence, not new live platform testing.
+
+
+## CLI input and current documentation — 2026-12-29
+
+Current installation examples and capability claims were reviewed separately
+from historical verification records. Vendored governance source, platform
+operations, authorization, risk levels, budgets and undo design are unchanged.
+Full release validation and actual channel acceptance are recorded separately.
+
+Release-candidate validation after the 0.16.3 bump: the locked full
+suite passed (457 collected cases), Ruff passed, and Bandit reported zero
+Medium-or-higher findings. A fresh outside-checkout installation of the built
+wheel matched all Python source hashes and passed the MCP outcome tests.
+All 35 tool suites and all five handbook gates passed for this batch.

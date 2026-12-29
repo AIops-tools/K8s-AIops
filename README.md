@@ -44,10 +44,12 @@ context bound to a read-only RBAC role and the writes fail at the apiserver —
 the place that actually owns the permission.
 
 So there is no read-only switch, no policy file, no approval gate to configure.
-The one thing the tool guarantees is that nothing is silent: **every call, over
-MCP and over the CLI alike, lands an audit row** in `~/.k8s-aiops/audit.db`, and
-destructive writes still capture their before-state and record an inverse where
-one exists. The runaway budget guard is a safety backstop, not authorization.
+MCP tools and platform CLI commands use the bundled audit path at `~/.k8s-aiops/audit.db`.
+Real platform writes require a durable pending audit intent before execution;
+an unavailable audit store prevents those writes. An unfinished final update
+remains pending for explicit reconciliation. Read-audit persistence failures
+are reported by audit health and diagnostics. Supported reversible writes
+record an inverse only when the actual prior state is available.
 
 > Each tool declares a `risk_level`, kept in agreement with its `[READ]`/`[WRITE]`
 > documentation tag by a test, and carried into the audit row as a descriptive

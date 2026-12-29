@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## v0.16.3 — 2026-12-29
+
+- Clarify current audit persistence boundaries and retain historical verification evidence.
 
 - Add layered PR/push CI, weekly full/compatibility runs, and full release checks with verified wheel artifacts.
 
